@@ -36,7 +36,7 @@ Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are t
 * `DefaultMod` : the value at which the attribute's modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default modifier.
 * `DefaultAbilityMod` : the value at which the attribute's ability modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default ability modifier.
 * `DefaultTotal` : the total value for the attribute when it has not been touched. All of Leveled's attributes use 0 as a default total.
-* `CanBeRemoved` : wether or not this `SecondaryAttributeDefinition` can be removed from its corresponding registry. This is usually true, except for `LifePoints` and `ManaPoints`.
+* `CanBeRemoved` : wether or not the element can be removed from its corresponding Registry; see Clearing a Registry for more information on its usage. This is usually true, except for `LifePoints` and `ManaPoints`.
 
 **For more information regarding the various `Default` properties and how they're used, check the properties section in [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute).**
 
