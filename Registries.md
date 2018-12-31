@@ -1,4 +1,4 @@
-## What they are & how to use them
+## What They Are & How To Use Them
 
 Leveled works with a system of **Registries**:
 * The registries are all children of the `GenericRegistry<TRegistryOf, TRegistryType>`, where `TRegistryOf` is the type the registry contains (such as `Ability`, `PrimaryAttributeDefinition`, etc.) and `TRegistryType` is the class itself.
@@ -16,7 +16,7 @@ The methods all the registries have are as follow:
 * `Register(TRegistryOf item)` : adds the item to the registry **_if it does not already contain an entry with the same name_** and returns true if the item was succesfully added; false if the registry already contains an entry with the same name. This method is thread-safe. 
 * `Remove(TRegistryOf item)` : tries to remove an item from the registry and returns true if it succeeded; otherwise false. This method is thread-safe.
 
-## Clearing a Registry
+## Clearing A Registry
 If your mod ever requires a clean registry to work with, all you need to do is `Registry.Instance.RequestClear()` (replacing `Registry` by the registry you want to clear, such as `AbilitiesRegistry`). One such use for this method would be removing all the default `PrimaryAttributeDefinition` and replacing them by your own, using Leveled as a base for a completely different experience. 
 
 There are a few rules to such a method however: 
