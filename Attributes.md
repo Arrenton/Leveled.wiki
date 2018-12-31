@@ -16,8 +16,8 @@ For an example on its usage, check [here](https://github.com/Arrenton/Leveled/wi
 
 ## PlayerPrimaryAttribute
 
-Player primary attributes (the class `PlayerPrimaryAttribute`) are the things that contain the current level, points, etc. for the corresponding [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These are the things you'll want to access when dealing with scaling or requirements most of the time. The class has the following properties:
-* `PrimaryAttributeDefinition` : the `PlayerPrimaryAttribute` uses this as a way to reference what its for.
+Player primary attributes (the class `PlayerPrimaryAttribute`) are the things that contain the current level, points, etc. for the corresponding [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These (along with [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute)) are the things you'll want to access when dealing with scaling or requirements most of the time. The class has the following properties:
+* `PrimaryAttributeDefinition` : used as a way to reference what its for.
 * `Level` : the level the player is in the corresponding attribute.
 * `Points` : the **total** amount of points has the player invested in the corresponding attribute.
 * `RequiredPoints` : the amount of points required for the next level. This is mostly used in the user interface.
@@ -57,3 +57,14 @@ The arguments for using such a method are described by the properties with the s
 The remaining static methods are pretty much described by their name. They all take two `PlayerPrimaryAttribute`, one of them being the main scaling and the other one being the alt. This is due to the fact that most secondary attributes scale according to two seperate primary attributes, f.e. INTELLIGENCE (INT) scales according to **mainly _attunement_** and **alternatively _enhancement_** and SPIRIT (SPR) scales the opposite.
 
 For an example on its usage, check [here](https://github.com/Arrenton/Leveled/wiki/Examples#defining-and-registering-a-secondary-attribute)!
+
+## PlayerSecondaryAttribute
+
+Player secondary attributes (the class `PlayerSecondaryAttribute`) are the things that contain the current base, modifier, ability modifier and total for the player. These (along with [PlayerPrimaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playerprimaryattribute)) are the things you'll want to access when dealing with scalings most of the time. The class has the following properties:
+* `SecondaryAttributeDefinition` : used a way to reference what its for.
+* `Base` : the current base value of an attribute. This value, even though its name suggests otherwise, actually changes.
+* `Mod` : the current modifier (be it from armor or anything other statistic)
+* `AbilityMod` : the current modifier calculated from the **[Abilities](https://github.com/Arrenton/Leveled/wiki/Abilities)**.
+* `Total` : the current attribute's total value; usually calculated from the base and modifier.
+
+The class' methods are simply shortcuts to their [SecondaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions), except for `Reset()`, which simply assigns the default value of each property from its corresponding `SecondaryAttributeDefinition` to the current values.
