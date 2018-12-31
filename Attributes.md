@@ -1,6 +1,6 @@
 ## What Are Attributes
 
-Attributes are separated into two categories : the [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primaryattributedefinitions) and the [**Secondary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#secondaryattributedefinitions).
+Attributes are separated into two categories : the [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions) and the [**Secondary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions).
 
 These classes are **immutable** since they serve as a definition and have their corresponding `Player` classes.
 
