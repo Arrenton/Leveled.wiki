@@ -25,3 +25,9 @@ There are a few rules to such a method however:
 * When `RequestClear()` is called, it marks the registry's content for deletion. If there are more than two marks, **_the registry will not clear_**!
 
 If a registry is cleared, the property `ClearedAtRuntime` will be set to true; otherwise, it will stay as false. It is thus recommended to verify this variable during the `PostSetupContent()` method of your `Mod` class.
+
+## Leveled Registries
+* `AbilitiesRegistry` (extends the `GenericRegistry<Ability, AbilitiesRegistry>`) : contains all the registered player [Abilities](https://github.com/Arrenton/Leveled/wiki/Abilities).
+* `LeveledCallablesRegistry` (extends the `GenericRegistry<LeveledCallable, LeveledCallablesRegistry>`) : contains all the methods usable by the [Call](https://github.com/blushiemagic/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) method from tModLoader.
+* `PrimaryAttributeDefinitionsRegistry` (extends the `GenericRegistry<PrimaryAttributeDefinitions, PrimaryAttributeDefinitionsRegistry>`) : contains all the registered [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#PrimaryAttributeDefinition). 
+* `SecondaryAttributeDefinitionsRegistry` (extends the `GenericRegistry<SecondaryAttributeDefinition, SecondaryAttributeDefinitionsRegistry>`) : contains all the [SecondaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#SecondaryAttributeDefinition). 
