@@ -10,7 +10,7 @@ Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [
 * `Name` : inherited from `ICanBeRegistered`, this is both an identifier and the text displayed on the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower), f.e. Physique and Attunement.
 * `MaxLevel` : the maximum level attainable for a specific Primary Attribute, f.e. 30 for the default Leveled Primary Attribute.
 * `Color` : the color for the [Petal](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower).
-* `CanBeRemoved` : defines wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage.
+* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage.
 
 For an example on its usage, check [here](https://github.com/Arrenton/Leveled/wiki/Examples#defining-and-registering-a-primary-attribute)!
 
@@ -36,7 +36,7 @@ Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are t
 * `DefaultMod` : the value at which the attribute's modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default modifier.
 * `DefaultAbilityMod` : the value at which the attribute's ability modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default ability modifier.
 * `DefaultTotal` : the total value for the attribute when it has not been touched. All of Leveled's attributes use 0 as a default total.
-* `CanBeRemoved` : wether or not the element can be removed from its corresponding Registry; see Clearing a Registry for more information on its usage. This is usually true, except for `LifePoints` and `ManaPoints`.
+* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage. This is usually true, except for `LifePoints` and `ManaPoints`.
 
 **For more information regarding the various `Default` properties and how they're used, check the properties section in [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute).**
 
