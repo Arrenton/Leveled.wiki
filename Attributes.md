@@ -12,6 +12,11 @@ Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [
 * `Color` : the color for the [Petal](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower).
 * `CanBeRemoved` : wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage.
 
+The class has the following methods:
+* `PlayerPrimaryAttribute GetPlayerPrimaryAttribute(Player player)` : bounces to `GetPlayerPrimaryAttribute(LeveledPlayer leveledPlayer)`.
+* `PlayerPrimaryAttribute GetPlayerPrimaryAttribute(ModPlayer modPlayer)` : bounces to `GetPlayerPrimaryAttribute(Player player)`.
+* `PlayerPrimaryAttribute GetPlayerPrimaryAttribute(LeveledPlayer leveledPlayer)` : returns the associated instance of `PlayerPrimaryAttribute` if the given player has the corresponding attribute; otherwise returns null.
+
 For an example on its usage, check [here](https://github.com/Arrenton/Leveled/wiki/Examples#defining-and-registering-a-primary-attribute)!
 
 ## PlayerPrimaryAttribute
