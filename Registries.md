@@ -1,4 +1,4 @@
-## What are registries & how to use them
+## What they are & how to use them
 
 Leveled works with a system of **Registries**:
 * The registries are all children of the `GenericRegistry<TRegistryOf, TRegistryType>`, where `TRegistryOf` is the type the registry contains (such as `Ability`, `PrimaryAttributeDefinition`, etc.) and `TRegistryType` is the class itself.
