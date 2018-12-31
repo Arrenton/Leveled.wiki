@@ -1,5 +1,7 @@
 ## What They Are & How To Use Them
 
+**NOTE: Most registries have a bunch of "obsolete" fields. Feel free to use them, as they're marked as obsolete for our own sake. Keep in mind that you should always check wether or not the fields you're using are null.**
+
 Leveled works with a system of **Registries**:
 * The registries are all children of the `GenericRegistry<TRegistryOf, TRegistryType>`, where `TRegistryOf` is the type the registry contains (such as `Ability`, `PrimaryAttributeDefinition`, etc.) and `TRegistryType` is the class itself.
 * The registries can all be accessed using `Registry.Instance` (`Registry` being the registry's class, such as `AbilitiesRegistry` or `PrimaryAttributeDefinitionsRegistry`). `Instance` is a singleton property of type `TRegistryType`.  
