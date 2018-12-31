@@ -6,7 +6,7 @@ These classes are **immutable** since they serve as a definition and have their 
 
 ## Primary Attribute Definitions
 
-Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [Petals](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) that display in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) automatically, f.e. Physique and Attunement. The class has the following properties:
+Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [Petals](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) that display in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) automatically, f.e. Physique and Attunement. They are stored in the `PrimaryAttributeDefinitionsRegistry` (see [Registries](https://github.com/Arrenton/Leveled/wiki/Registries)). The class has the following properties:
 * `Name` : inherited from `ICanBeRegistered`, this is both an identifier and the text displayed on the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower), f.e. Physique and Attunement.
 * `MaxLevel` : the maximum level attainable for a specific Primary Attribute, f.e. 30 for the default Leveled Primary Attribute.
 * `Color` : the color for the [Petal](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower).
@@ -26,7 +26,7 @@ Player primary attributes (the class `PlayerPrimaryAttribute`) are the things th
 
 **A NOTE BEFORE YOU GO IN**: these classes are still under construction. What is written here reflects the goal of the API, not what the current state of it is. We are actively working on it.
 
-Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are the numbers that display (or not) on the left side of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These are the things for which you need to define custom scaling if you define and register a new [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). The class has the following properties : 
+Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are the numbers that display (or not) on the left side of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These are the things for which you need to define custom scaling if you define and register a new [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). They are stored in the `SecondaryAttributeDefinitionsRegistry` (see [Registries](https://github.com/Arrenton/Leveled/wiki/Registries)). The class has the following properties : 
 * `Name` : inherited from `ICanBeRegistered`, this is both an identifier and the text displayed when you hover over the `ShortName` while in the [Status Interface](https://github.com/Arrenton/Leveled/wiki/StatusInterface).
 * `ShortName` : the abbreviation for the `Name`, this text is displayed on the left of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) and in the [Status Interface](https://github.com/Arrenton/Leveled/wiki/StatusInterface).
 * `CalculateDuringPreMovement` : wether or not the **damage scaling** (also known as the `Action<PlayerSecondaryAttribute> calculate` in `MakeAttributeDefinition<T>` should be calculated before the player's movements are applied (`PreUpdateMovement` in your `ModPlayer` class).
