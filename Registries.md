@@ -12,7 +12,7 @@ The methods all the registries have are as follow:
 * `Get(string name)` : returns the instance of `T` found with the given name; null if there is no entry.
 * `GetIndex(TRegistryOf item)` : returns the index for the specified instance of `TRegistryOf`; -1 if not found.
 * `GetIndex(string name)` : returns the index for the specified instance of `TRegistryOf`; -1 if not found. 
-* `RequestClear()` : schedules the registry's content for deletion; see **Clearing a Registry** for more information.
+* `RequestClear()` : schedules the registry's content for deletion; see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information.
 * `Register(TRegistryOf item)` : adds the item to the registry **_if it does not already contain an entry with the same name_** and returns true if the item was succesfully added; false if the registry already contains an entry with the same name. This method is thread-safe. 
 * `Remove(TRegistryOf item)` : tries to remove an item from the registry and returns true if it succeeded; otherwise false. This method is thread-safe.
 
