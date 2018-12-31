@@ -38,11 +38,14 @@ Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are t
 * `DefaultTotal` : the total value for the attribute when it has not been touched. All of Leveled's attributes use 0 as a default total.
 * `CanBeRemoved` : wether or not this `SecondaryAttributeDefinition` can be removed from its corresponding registry. This is usually true, except for `LifePoints` and `ManaPoints`.
 
+**For more information regarding the various `Default` properties and how they're used, check the properties section in [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute).**
+
 The secondary attributes have custom scaling that you cannot access through a property. They are instead accessed through a method, which is as follows: 
 * `void AddPlayerStatCalculation<T>(Action<T> playerStatCalculation)`, where `T` is a child (extends) of `ModPlayer`. This adds a player statistic calculation, which is then called by the `ApplyStatCalculation` method. Unless the scalings have all been removed, Leveled scaling should be the first one to be called. Thus, if you want to add your own scaling, assuming it has been calculated by Leveled, you should use `leveledPlayer.YourScaling.Base +=` or `leveledPlayer.YourScaling.Base *=` and so on, depending on what effect you want to have.
 
 The remaining methods in the class are as follows:
 * `void AffectPlayer(ModPlayer modPlayer)` : executes all the player affections specified with the `affectPlayer` of type `Action<T>` when using the method `MakeAttributeDefinition<T>(…)` or `affectPlayer` of type `Action<ModPlayer>` if using the constructor. There is currently no way to have more than one "affection".
+* bool `RequestRemoveScalings()` : currently, this method simply removes all the scalings from the player stat calculations; always returns true.
 
 To make an attribute, it is recommended to use the following method: 
 `SecondaryAttributeDefinition MakeAttributeDefinition<T>(string name, string shortName, Action<T> affectPlayer, Action<T> playerStatCalculation, Action<PlayerSecondaryAttribute> reset, Action<PlayerSecondaryAttribute> calculate, bool canBeRemoved = true, bool calculateDuringPreMovement = true, int defaultBase = 1, int defaultMod = 0, int defaultAbilityMod = 0, int defaultTotal = 0)` : this method might not always be up to date, so its best to check the object browser for the correct signature (assuming you're running the latest version of Leveled).  
@@ -51,4 +54,6 @@ This method creates a `SecondaryAttributeDefinition` and replaces the `ModPlayer
 
 The arguments for using such a method are described by the properties with the same name in the **Properties** section of this class.
 
-**For more information regarding the various `Default` properties and how they're used, check the properties section in [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute).**
+The remaining static methods are pretty much described by their name. They all take two `PlayerPrimaryAttribute`, one of them being the main scaling and the other one being the alt. This is due to the fact that most secondary attributes scale according to two seperate primary attributes, f.e. INTELLIGENCE (INT) scales according to **mainly _attunement_** and **alternatively _enhancement_** and SPIRIT (SPR) scales the opposite.
+
+For an example on its usage, check [here](https://github.com/Arrenton/Leveled/wiki/Examples#defining-and-registering-a-secondary-attribute)!
