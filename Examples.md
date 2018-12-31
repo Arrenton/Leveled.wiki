@@ -11,12 +11,14 @@ public void Load()
 
 public PrimaryAttributeDefinition CustomAttribute { get; private set; }
 ```
-It's very important to keep a reference to this attribute somewhere, unless you want to have to write
+It's very important to keep a reference to this attribute somewhere, unless you want to write
 ```c#
 Main.player[Main.myPlayer].GetModPlayer<LeveledPlayer>().GetPlayerPrimaryAttribute(PrimaryAttributeDefinitionsRegistry.Instance.Get("CustomAttribute"));
 ```
 
-Instead of just
+instead of just
 ```c#
 CustomAttribute.GetPlayerPrimaryAttribute(Main.player[Main.myPlayer]);
+// or
+leveledPlayer.GetPlayerPrimaryAttribute(CustomAttribute);
 ```
