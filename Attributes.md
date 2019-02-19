@@ -1,16 +1,16 @@
 ## What Are Attributes
 
-Attributes are separated into two categories : the [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions) and the [**Secondary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions).
+Attributes are separated into two categories: the [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions) and the [**Secondary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions).
 
 These classes are **immutable** since they serve as a definition and have their corresponding `Player` classes.
 
 ## Primary Attribute Definitions
 
-Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [Petals](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) that display in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) automatically, f.e. Physique and Attunement. They are stored in the `PrimaryAttributeDefinitionsRegistry` (see [Registries](https://github.com/Arrenton/Leveled/wiki/Registries)). The class has the following properties:
-* `Name` : inherited from `ICanBeRegistered`, this is both an identifier and the text displayed on the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower), f.e. Physique and Attunement.
+Primary attribute definitions (the class `PrimaryAttributeDefinition`) are the [Petals](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) that display in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) automatically, f.e. Physique and Attunement. They are stored in the `PrimaryAttributeDefinitionManager` (see [Managers](https://github.com/Arrenton/Leveled/wiki/Managers)). The class has the following properties:
+* `Name` : inherited from `ICanBeManaged`, this is both an identifier and the text displayed on the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower), f.e. Physique and Attunement.
 * `MaxLevel` : the maximum level attainable for a specific Primary Attribute, f.e. 30 for the default Leveled Primary Attribute.
 * `Color` : the color for the [Petal](https://github.com/Arrenton/Leveled/wiki/PowerFlower#Petal) in the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower).
-* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage.
+* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Manager](https://github.com/Arrenton/Leveled/wiki/Managers); see [Clearing a Manager](https://github.com/Arrenton/Leveled/wiki/Managers#clearing-a-manager) for more information on its usage.
 
 The class has the following methods:
 * `PlayerPrimaryAttribute GetPlayerPrimaryAttribute(Player player)` : bounces to `GetPlayerPrimaryAttribute(LeveledPlayer leveledPlayer)`.
@@ -31,7 +31,7 @@ Player primary attributes (the class `PlayerPrimaryAttribute`) are the things th
 
 **A NOTE BEFORE YOU GO IN**: these classes are still under construction. What is written here reflects the goal of the API, not what the current state of it is. We are actively working on it.
 
-Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are the numbers that display (or not) on the left side of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These are the things for which you need to define custom scaling if you define and register a new [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). They are stored in the `SecondaryAttributeDefinitionsRegistry` (see [Registries](https://github.com/Arrenton/Leveled/wiki/Registries)). The class has the following properties : 
+Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are the numbers that display (or not) on the left side of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower). These are the things for which you need to define custom scaling if you define and register a new [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). They are stored in the `SecondaryAttributeDefinitionManager` (see [Managers](https://github.com/Arrenton/Leveled/wiki/Managers)). The class has the following properties : 
 * `Name` : inherited from `ICanBeRegistered`, this is both an identifier and the text displayed when you hover over the `ShortName` while in the [Status Interface](https://github.com/Arrenton/Leveled/wiki/StatusInterface).
 * `ShortName` : the abbreviation for the `Name`, this text is displayed on the left of the [Power Flower](https://github.com/Arrenton/Leveled/wiki/PowerFlower) and in the [Status Interface](https://github.com/Arrenton/Leveled/wiki/StatusInterface).
 * `CalculateDuringPreMovement` : wether or not the **damage scaling** (also known as the `Action<PlayerSecondaryAttribute> calculate` in `MakeAttributeDefinition<T>` should be calculated before the player's movements are applied (`PreUpdateMovement` in your `ModPlayer` class).
@@ -41,7 +41,7 @@ Secondary attribute definitions (the class `SecondaryAttributeDefinition`) are t
 * `DefaultMod` : the value at which the attribute's modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default modifier.
 * `DefaultAbilityMod` : the value at which the attribute's ability modifier starts when it has not been touched. All of Leveled's attributes use 0 as a default ability modifier.
 * `DefaultTotal` : the total value for the attribute when it has not been touched. All of Leveled's attributes use 0 as a default total.
-* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Registry](https://github.com/Arrenton/Leveled/wiki/Registries); see [Clearing a Registry](https://github.com/Arrenton/Leveled/wiki/Registries#clearing-a-registry) for more information on its usage. This is usually true, except for `LifePoints` and `ManaPoints`.
+* `CanBeRemoved` : wether or not the element can be removed from its corresponding [Manager](https://github.com/Arrenton/Leveled/wiki/Managers); see [Clearing a Manager](https://github.com/Arrenton/Leveled/wiki/Managers#clearing-a-manager) for more information on its usage. This is usually true, except for `LifePoints` and `ManaPoints`.
 
 **For more information regarding the various `Default` properties and how they're used, check the properties section in [PlayerSecondaryAttribute](https://github.com/Arrenton/Leveled/wiki/Attributes#playersecondaryattribute).**
 
