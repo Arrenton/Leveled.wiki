@@ -18,7 +18,7 @@ sealed class FortitudeDefender01 : FortitudeAbility
 }
 ```
 
-The code for `FortitudeDefender01` is:
+The code for `FortitudeAbility` is:
 ```csharp
 abstract class FortitudeAbility : Ability
 {
