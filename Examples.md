@@ -25,7 +25,7 @@ leveledPlayer.GetPlayerPrimaryAttribute(CustomAttribute);
 
 ## Creating an Ability
 
-This is an example ability (`FortitudeDefender01`):
+Creating an [Ability](https://github.com/Arrenton/Leveled/wiki/Abilities) is fairly simple. This is an example ability (`FortitudeDefender01`):
 ```csharp
 sealed class FortitudeDefender01 : FortitudeAbility
 {
@@ -42,7 +42,7 @@ sealed class FortitudeDefender01 : FortitudeAbility
 ```
 
 The code for `FortitudeAbility` is:
-```csharp
+```c#
 abstract class FortitudeAbility : Ability
 {
     protected FortitudeAbility(int requiredAttributeLevel, int requiredCombinedLevel, int requiredAP, 
