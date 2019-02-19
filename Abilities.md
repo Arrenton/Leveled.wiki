@@ -1,6 +1,6 @@
 ## What Are Abilities
 
-Abilities are the things you unlock after leveling up a [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). You can make your own `Abilities` by extending the `Ability` class. The class contains a bunch of methods which you can overrides. These methods are called when their appropriate `ModPlayer` methods are called.
+Abilities are the things you unlock after leveling up a [**Primary Attributes**](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). You can make your own `Abilities` by extending the `Ability` class. The class contains a bunch of methods which you can override. These methods are called when their appropriate `ModPlayer` methods are called.
 
 An example would be Fortitude's Defender 01:
 ```csharp
