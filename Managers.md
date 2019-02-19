@@ -29,7 +29,7 @@ There are a few rules to such a method however:
 If a manager is cleared, the property `ClearedAtRuntime` will be set to true; otherwise, it will stay as false. It is thus recommended to verify this variable during the `PostSetupContent()` method of your `Mod` class.
 
 ## Leveled Managers
-* `AbilitiesManager` (extends the `GenericManager<Ability, AbilitiesManager>`) : contains all the registered player [Abilities](https://github.com/Arrenton/Leveled/wiki/Abilities).
-* `LeveledCallablesManager` (extends the `GenericManager<LeveledCallable, LeveledCallablesManager>`) : contains all the methods usable by the [Call](https://github.com/blushiemagic/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) method from tModLoader.
-* `PrimaryAttributeDefinitionsManager` (extends the `GenericManager<PrimaryAttributeDefinitions, PrimaryAttributeDefinitionsManager>`) : contains all the registered [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). 
-* `SecondaryAttributeDefinitionsManager` (extends the `GenericManager<SecondaryAttributeDefinition, SecondaryAttributeDefinitionsManager>`) : contains all the [SecondaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions). 
+* `AbilityManager` (extends the `GenericManager<Ability, AbilitiesManager>`) : contains all the registered player [Abilities](https://github.com/Arrenton/Leveled/wiki/Abilities).
+* `LeveledCallableManager` (extends the `GenericManager<LeveledCallable, LeveledCallablesManager>`) : contains all the methods usable by the [Call](https://github.com/blushiemagic/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) method from tModLoader.
+* `PrimaryAttributeDefinitionManager` (extends the `GenericManager<PrimaryAttributeDefinitions, PrimaryAttributeDefinitionsManager>`) : contains all the registered [PrimaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions). 
+* `SecondaryAttributeDefinitionManager` (extends the `GenericManager<SecondaryAttributeDefinition, SecondaryAttributeDefinitionsManager>`) : contains all the [SecondaryAttributeDefinition](https://github.com/Arrenton/Leveled/wiki/Attributes#secondary-attribute-definitions). 
