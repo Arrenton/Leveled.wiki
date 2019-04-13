@@ -1,6 +1,6 @@
 ## Making Town NPCs Level Up With Downed Bosses ##
 
-You can make **ALL** NPCs scale with different conditions by adding a `LevelAffectingDelegate` to the `NPCStats` class with the `AddTownNPCLevelAffection`: 
+You can make **ALL** NPCs scale with different conditions by adding a `LevelAffectingDelegate` to the `LeveledNPCStats` class with the `AddTownNPCLevelAffection`: 
 ```csharp
 AddTownNPCLevelAffection((ref int level) => StandardLevelAffection(NPC.downedBoss1, ref level, 5));
 ```
