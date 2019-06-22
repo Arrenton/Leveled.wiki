@@ -1,3 +1,5 @@
+[Here is an entire example mod. ](https://github.com/terraria-leveled-team/Leveled.CompatibilityPatches.Thorium)
+
 ## Defining And Registering A Primary Attribute
 
 Creating a [Primary Attribute Definition](https://github.com/Arrenton/Leveled/wiki/Attributes#primary-attribute-definitions) is actually quite simple: you simply need to create a definition and register it!
