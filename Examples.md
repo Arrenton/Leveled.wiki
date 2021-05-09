@@ -56,9 +56,9 @@ abstract class FortitudeAbility : Ability
 }
 ```
 
-You then need to register the ability with the [AbilityManager](https://github.com/Arrenton/Leveled/wiki/Managers):
+You then need to add the ability with the [AbilityManager](https://github.com/Arrenton/Leveled/wiki/Managers):
 ```csharp
-AbilityManager.Register(new FortitudeDefender01());
+AbilityManagerApi.AddAbility(new FortitudeDefender01());
 ```
 
 This code needs (as far as our testing goes) in `PostSetupContent` of your `Mod` implementing class.
