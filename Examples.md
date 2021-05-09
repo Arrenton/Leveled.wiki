@@ -56,7 +56,7 @@ abstract class FortitudeAbility : Ability
 }
 ```
 
-You then need to add the ability with the [AbilityManager](https://github.com/Arrenton/Leveled/wiki/Managers):
+You then need to add the ability with the AbilityManagerApi class:
 ```csharp
 AbilityManagerApi.AddAbility(new FortitudeDefender01());
 ```
